@@ -4,6 +4,8 @@
 
 It's called "Fibrocerium" (from fibrosis, cerebrum, and luciferium) and can heal one scar, old wound or one of the chronic condition ailments: Alzheimer's, artery blockage, asthma, bad back, blindness, cataract, carcinoma, dementia, frail and hearing loss in 15 to 30 days.
 
+It's a quick way to heal scar, old wound and chronic conditions ailments. It can be bought at any moment or produced at the start of the industrial tech level, needing only "Drug production" as a prerequisite.
+
 [h2]How to buy and make fibrocerium?[/h2]
 
 Fibrocerium can be bought from faction bases and exotic goods traders for a market value of 385 silver. The trade value, with the 140% modifier and a colonist's Trade Price Improvement stat at 100%, is [b]540 silver[/b]. That's the cost of fibrocerium, [b]when bought[/b], to heal one permanent injury or chronic condition ailment.
@@ -11,8 +13,6 @@ Fibrocerium can be bought from faction bases and exotic goods traders for a mark
 Research "Fibrocerium production" (600 research points, behind "Drug production").
 A pill of fibrocerium is made with 1 luciferium, 2 glitterworld medicine and 10 neutroamines at a drug lab production bench with a minimum skilled colonist of 3 in intellectual and crafting.
 The market value of those products is 230 silver (70 for luciferium, 100 for glitterworld medicine, and 60 for ten neutroamines), but the trade value, with the 140% modifier and a colonist's Trade Price Improvement stat at 100%, is [b]322 silver[/b]. That's the cost of fibrocerium, [b]when produced[/b], to heal one permanent injury or chronic condition ailment.
-
-It's a quick way to heal scar, old wound and chronic conditions ailments. It can be bought at any moment or produced at the start of the industrial tech level, needing only "Drug production" as a prerequisite.
 
 [h2]How to use fibrocerium?[/h2]
 
@@ -33,6 +33,7 @@ When a pawn stops taking pills of fibrocerium, and the need comes to 0%, then th
     [*]Serious pain (+15%, normally comes with −10 mood penalty)
     [*]Increased Social Fight Chance (+200%)
 [/list]
+
 [b]The withdrawal phase will end after 15 days[/b] but can last longer if several fibrocerium pills were taken in a short time.
 
 [h2]Alternatives to fibrocerium[/h2]
